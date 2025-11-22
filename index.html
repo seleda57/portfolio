@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Моё портфолио</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Анимированный фон -->
+  <div class="background-animation">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+
+  <!-- Навигация -->
+  <nav class="navbar">
+    <div class="nav-logo">🌸 Асема</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Главная</a></li>
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#skills">Навыки</a></li>
+      <li><a href="#projects">Проекты</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+    <div class="theme-toggle" id="themeToggle">
+      <span class="sun">☀️</span>
+      <span class="moon">🌙</span>
+    </div>
+  </nav>
+
+  <!-- Декоративный цветок -->
+  <div class="flower" id="flower">🌸</div>
+
+  
+  <!-- Главная секция -->
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Асема</h1>
+        <p class="hero-subtitle">Я начинающий фронтенд-разработчик / веб-дизайнер</p>
+        <p class="hero-description">Создаю современные и красивые сайты с анимациями</p>
+        <a href="#projects" class="btn">Посмотреть мои проекты</a>
+      </div>
+      <div class="hero-image">
+        <div class="image-frame">
+          <div class="image-placeholder">
+            <!-- ВАЖНО: Замените этот URL на постоянную ссылку на ваше изображение -->
+            <img src="C:\Users\user\Downloads\ce6eab5b-0a4e-43e2-a269-95e6f66e9451.jpeg" alt="Моё фото" class="profile-photo"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Секция "Обо мне" -->
+  <section id="about" class="section about">
+    <h2 class="section-title">Обо мне</h2>
+    <div class="about-content">
+      <p>Привет! Меня зовут Асема, и я начинающий фронтенд-разработчик с увлечением к созданию красивых и функциональных веб-сайтов.</p>
+      <p>Я учусь создавать современные интерфейсы с использованием HTML, CSS и JavaScript, уделяя особое внимание деталям, анимациям и пользовательскому опыту.</p>
+      <p>В свободное время я люблю изучать новые технологии, экспериментировать с дизайном и совершенствовать свои навыки программирования.</p>
+    </div>
+  </section>
+
+  <!-- Секция навыков -->
+  <section id="skills" class="section skills">
+    <h2 class="section-title">Навыки</h2>
+    <div class="skills-grid">
+      <div class="skill-item">
+        <div class="skill-icon">💻</div>
+        <h3>HTML / CSS</h3>
+        <p>Создание структуры и стилей</p>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>Интерактивность и анимации</p>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">📱</div>
+        <h3>Responsive Design</h3>
+        <p>Адаптивная верстка</p>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">🔧</div>
+        <h3>Git / GitHub</h3>
+        <p>Контроль версий</p>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">🎨</div>
+        <h3>Figma</h3>
+        <p>UI/UX дизайн</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция проектов -->
+  <section id="projects" class="section projects">
+    <h2 class="section-title">Мои проекты</h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card featured">
+        <div class="project-image">
+          <div class="project-icon">🚀</div>
+        </div>
+        <div class="project-content">
+          <h3>Sky Journey</h3>
+          <p>Анимированный сайт-путешествие с интерактивными элементами</p>
+          <a href="https://sky-journey-2n2h.vercel.app/" target="_blank" class="project-link">Открыть проект →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-icon">💡</div>
+        </div>
+        <div class="project-content">
+          <h3>Проект 2</h3>
+          <p>Описание второго проекта</p>
+          <a href="#" target="_blank" class="project-link">Посмотреть →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-icon">✨</div>
+        </div>
+        <div class="project-content">
+          <h3>Проект 3</h3>
+          <p>Описание третьего проекта</p>
+          <a href="#" target="_blank" class="project-link">Посмотреть →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Секция контактов -->
+  <section id="contact" class="section contact">
+    <h2 class="section-title">Связаться со мной</h2>
+
+    <div class="contact-wrapper">
+      <div class="socials-section">
+        <h3>Мои социальные сети</h3>
+        <div class="socials-list">
+          <a href="https://www.instagram.com/seled_seld?igsh=cXQ0eXNpM3h3NHRl&utm_source=qr" target="_blank" class="social-link instagram">
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+          <a href="https://github.com/seleda57" target="_blank" class="social-link github">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="https://t.me/Elina_bloxa" target="_blank" class="social-link telegram">
+            <i class="fab fa-telegram"></i> Telegram
+          </a>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form">
+        <h3>Напишите мне</h3>
+        <input type="text" placeholder="Ваше имя" required />
+        <input type="email" placeholder="Ваш email" required />
+        <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+        <button type="submit" class="btn">Отправить сообщение</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <h3>🌸 Асема</h3>
+        <p>Создаю красивые веб-сайты</p>
+      </div>
+      <div class="footer-links">
+        <h4>Навигация</h4>
+        <a href="#hero">Главная</a>
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contact">Контакты</a>
+      </div>
+      <div class="footer-social">
+        <h4>Социальные сети</h4>
+        <div class="footer-social-icons">
+          <a href="https://www.instagram.com/seled_seld?igsh=cXQ0eXNpM3h3NHRl&utm_source=qr" target="_blank">📷</a>
+          <a href="https://github.com/seleda57" target="_blank">💻</a>
+          <a href="https://t.me/Elina_bloxa" target="_blank">✈️</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Асема. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
